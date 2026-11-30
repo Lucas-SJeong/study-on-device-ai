@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.onnx
+*.engine
+*.trt
+*.pt
+*.pth
+*.tflite
+.DS_Store
