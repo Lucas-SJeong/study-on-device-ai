@@ -15,8 +15,8 @@ Hands-on experiments, deployment notes, and latency/memory benchmarks for runnin
 | Track | Topics | Status |
 | :--- | :--- | :---: |
 | **01. Model Export & Runtimes** | PyTorch → ONNX → TensorRT / ONNX Runtime / TFLite export pipelines & numerical parity checks | `In Progress` |
-| **02. Quantization** | Post-Training Quantization (FP16, Dynamic/Static INT8), calibration datasets, accuracy vs. latency trade-offs | `Planned` |
-| **03. Pruning & Distillation** | Structured/unstructured pruning, knowledge distillation for lightweight vision & policy backbones | `Planned` |
+| **02. Quantization** | Post-Training Quantization (FP16, Dynamic/Static INT8), calibration datasets, accuracy vs. latency trade-offs | `In Progress` |
+| **03. Pruning & Distillation** | Structured/unstructured pruning, knowledge distillation for lightweight vision & policy backbones | `In Progress` |
 | **04. Edge Benchmarking** | End-to-end latency (p50/p95), throughput (FPS), peak RAM/VRAM, and power-efficiency profiling | `Planned` |
 
 ## Repository Conventions
@@ -29,3 +29,9 @@ Each experiment folder will follow a consistent layout:
 ├── scripts/         # Export, quantization, and profiling scripts
 └── results/         # Latency/accuracy measurements and plots
 ```
+
+## Study Notes & Experiments
+
+* [`Optimization/`](./Optimization/README.md) — Fashion-MNIST CNN Quantization & Pruning
+  * [`quantization.ipynb`](./Optimization/quantization.ipynb) — Symmetric uniform quantization & TFLite Full Integer (INT8) conversion
+  * [`pruning.ipynb`](./Optimization/pruning.ipynb) — Weight magnitude mask pruning (`In Progress`)
